@@ -1,4 +1,4 @@
-# Nordfronten
+# Fedrelandet
 
 Et strategispill om et tenkt angrep på Norge i vår tid. Du leder norske styrker fra E6 og inn i Kirkenes, med stridsvogner, infanteri, artilleri, droner, fly og sanitet. Alt snakkes på norsk, med engelsk tekst under.
 
@@ -8,9 +8,9 @@ Et strategispill om et tenkt angrep på Norge i vår tid. Du leder norske styrke
 
 ## Last ned og spill
 
-1. Gå til **[siste utgave](../../releases/latest)** og last ned `Nordfronten.zip`.
+1. Gå til **[siste utgave](../../releases/latest)** og last ned `Fedrelandet.zip`.
 2. Høyreklikk på filen og velg **Pakk ut alle**. Spillet starter ikke riktig fra inni zip-filen.
-3. Åpne mappen og start `Nordfronten.exe`.
+3. Åpne mappen og start `Fedrelandet.exe`.
 
 Windows kan vise «Windows beskyttet PC-en din», fordi spillet ikke er signert. Vil du fortsette, trykker du **Mer info** og så **Kjør likevel**. Last bare ned spillet fra denne siden.
 
@@ -42,9 +42,9 @@ Spillet er under arbeid. Det første oppdraget, Kirkenes, kan spilles fra start 
 
 ## English
 
-1. Open the **[latest release](../../releases/latest)** and download `Nordfronten.zip`.
+1. Open the **[latest release](../../releases/latest)** and download `Fedrelandet.zip`.
 2. Right-click the file and choose **Extract All**.
-3. Open the folder and start `Nordfronten.exe`.
+3. Open the folder and start `Fedrelandet.exe`.
 
 Windows may warn you because the game is not signed; choose **More info**, then **Run anyway** if you want to continue. The menus are in Norwegian. Spoken lines have English subtitles.
 
